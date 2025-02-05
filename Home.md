@@ -1,6 +1,11 @@
-Welcome to the Qog App Creation wiki! We currently have documentation on the following topics:
+# Welcome to the Custom Qog App Creation wiki! 
 
-- App creation
-- Action creation
-- Trigger creation
-- Publishing
+This wiki provides a step-by-step guide on creating and using a custom app using the provided template.
+
+**Key Topics:**
+
+* [[Getting Started]]
+* [[Qore Custom App]]
+* [[Actions]]
+* [[Triggers]]
+* [[Publishing]]
