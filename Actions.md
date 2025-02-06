@@ -1,10 +1,10 @@
 # Action Creation
+## Action options
 
 ## Swagger schema actions
 
 ## Code based actions
 
-## Action options
 
 ## Next Steps
 * [[Triggers]]
