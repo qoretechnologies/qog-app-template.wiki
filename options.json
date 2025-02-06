@@ -7,11 +7,12 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Getting-Started.md",
-      "Qore-Custom-App.md",
-      "Actions.md",
-      "Triggers.md"
+      "1.-Home.md",
+      "2.-Getting-Started.md",
+      "3.-Qore-Custom-App.md",
+      "4.-Actions.md",
+      "5.-Triggers.md",
+      "6.-Publishing.md"
     ]
   },
   "separator": "~",
