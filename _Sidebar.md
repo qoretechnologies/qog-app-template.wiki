@@ -1,7 +1,7 @@
   # Pages
-  * [Home](./Home)
-  * [Getting Started](./Getting-Started)
-  * [Qore Custom App](./Qore-Custom-App)
-  * [Actions](./Actions)
-  * [Triggers](./Triggers)
-  * [Publishing](./Publishing)
+  * [Home](Home)
+  * [Getting Started](2.Getting-Started)
+  * [Qore Custom App](3.Qore-Custom-App)
+  * [Actions](4.Actions)
+  * [Triggers](5.Triggers)
+  * [Publishing](6.Publishing)
